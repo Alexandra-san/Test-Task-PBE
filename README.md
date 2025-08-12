@@ -12,6 +12,37 @@ Python скрипт для обработки JSON лог-файлов и ген
 - 88% покрытие тестами
 - Код проверен линтером Ruff
 
+## Примеры исполнения 
+
+```bash
+python main.py --file task/example1.log --report average
+```
+
+![alt text](https://github.com/Alexandra-san/Test-Task-PBE/blob/main/screenshots/example1.png?raw=true "Пример 1")
+
+
+```bash
+python main.py --file task/example2.log --report average
+```
+
+![alt text](https://github.com/Alexandra-san/Test-Task-PBE/blob/main/screenshots/example2.png?raw=true "Пример 2")
+
+
+```bash
+python main.py --file task/example1.log task/example2.log --report average
+```
+
+![alt text](https://github.com/Alexandra-san/Test-Task-PBE/blob/main/screenshots/example3.png?raw=true "Пример 3")
+
+
+```bash
+python main.py --file task/example1.log --report average --date 2025-06-22
+```
+
+![alt text](https://github.com/Alexandra-san/Test-Task-PBE/blob/main/screenshots/example4.png?raw=true "Пример 4")
+
+
+
 ## Установка
 
 ### С помощью uv (рекомендуется):
